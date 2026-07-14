@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohamed Ismail — Marketing Strategy Specialist. Helping brands build stronger positioning, improve digital performance, and create marketing systems that drive measurable growth.">
+  <meta name="keywords" content="Marketing Strategy, Brand Positioning, Advertising Strategy, Performance Marketing, Campaign Planning, Audience Research, Marketing Analytics, Digital Growth Strategy">
+  <meta name="author" content="Mohamed Ismail">
+  <meta property="og:title" content="Mohamed Ismail — Marketing Strategy Specialist">
+  <meta property="og:description" content="Strategy-first marketing professional helping brands build stronger positioning, improve digital performance, and create systems that drive measurable business growth.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231A2E1A'/%3E%3Ctext x='16' y='22' font-family='serif' font-size='18' fill='%23F5F0E8' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+  <title>Mohamed Ismail — Marketing Strategy Specialist</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ==================== LOADER ==================== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-logo">
+      <span class="loader-logo-text">MI</span>
+    </div>
+    <div class="loader-progress">
+      <div class="loader-progress-bar"></div>
+    </div>
+  </div>
+
+  <!-- ==================== CURSOR ==================== -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <div class="cursor-label" id="cursorLabel"></div>
+  </div>
+
+  <!-- ==================== SCROLL PROGRESS ==================== -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true">
+    <div class="scroll-progress-fill"></div>
+  </div>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Mohamed Ismail - Home">
+        <span class="nav-logo-text">MI</span>
+      </a>
+      <div class="nav-links">
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#brand-identity" class="nav-link" data-section="brand-identity">Brand Identity</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== MOBILE MENU ==================== -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <div class="mobile-menu-inner">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#brand-identity" class="mobile-link">Brand Identity</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+    </div>
+  </div>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero section" id="hero">
+    <div class="hero-bg">
+      <div class="hero-grain"></div>
+      <div class="hero-glow" id="heroGlow"></div>
+    </div>
+    <div class="container hero-container">
+      <div class="hero-label reveal-text">Mohamed Ismail</div>
+      <h1 class="hero-title">
+        <div class="hero-title-line">
+          <span class="hero-title-word" data-word="Strategy">Strategy</span>
+          <span class="hero-title-word" data-word="Is">Is</span>
+          <span class="hero-title-word" data-word="the">the</span>
+          <span class="hero-title-word" data-word="Work.">Work.</span>
+        </div>
+        <div class="hero-title-line">
+          <span class="hero-title-word" data-word="Design">Design</span>
+          <span class="hero-title-word" data-word="Is">Is</span>
+          <span class="hero-title-word" data-word="the">the</span>
+          <span class="hero-title-word" data-word="Outcome.">Outcome.</span>
+        </div>
+      </h1>
+      <p class="hero-subtitle reveal-text">I help brands build stronger positioning, improve digital performance, and create marketing systems that drive measurable business growth. My work spans marketing strategy, advertising, and brand identity — each grounded in research and strategic thinking.</p>
+      <div class="hero-actions">
+        <a href="#experience" class="btn btn-primary" data-magnetic>
+          <span class="btn-text">View Experience</span>
+          <span class="btn-icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M1 8H15M15 8L8 1M15 8L8 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+
+      </div>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true">
+      <span class="scroll-indicator-text">Scroll</span>
+      <div class="scroll-indicator-line"></div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number reveal">01</span>
+        <h2 class="section-title reveal-text">About</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-content">
+          <p class="about-text-large reveal-text">
+            I approach marketing as a system — and brand identity as its visual language.
+          </p>
+          <div class="about-text-body">
+            <p class="reveal-text">I am a marketing strategy specialist based in Zagazig, Egypt. My work spans marketing strategy, advertising, content strategy, customer psychology, performance analytics, and brand identity design. Rather than executing isolated campaigns, I focus on understanding customer behavior, identifying growth opportunities, and designing strategies that improve business performance.</p>
+            <p class="reveal-text">With one year of practical experience in brand identity design and three completed brand identity projects, I combine strategic thinking with visual branding to build brands that are both recognizable and strategically positioned. Every identity I develop starts with strategy — brand positioning, audience understanding, and market context — before any visual decisions are made.</p>
+            <p class="reveal-text">Every marketing decision should be supported by data, customer insights, and business objectives. I believe sustainable growth comes from understanding customers, measuring performance, and continuously optimizing strategy. Research comes before execution. Positioning comes before creative. Systems come before campaigns.</p>
+            <p class="reveal-text">Beyond marketing strategy, I have led teams, organized national and international events, developed training programs, and built strategic partnerships. These experiences have shaped how I approach problems — analytically, collaboratively, and with a focus on measurable outcomes.</p>
+          </div>
+          <div class="about-stats">
+            <div class="stat reveal">
+              <span class="stat-number" data-count="4">0</span>
+              <span class="stat-label">Years in Marketing</span>
+            </div>
+            <div class="stat reveal">
+              <span class="stat-number" data-count="12">0</span>
+              <span class="stat-label">Leadership Badges</span>
+            </div>
+            <div class="stat reveal">
+              <span class="stat-number" data-count="10">0</span>
+              <span class="stat-label">Community Campaigns</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-expertise">
+          <h3 class="about-expertise-title reveal-text">Core Expertise</h3>
+          <div class="expertise-list">
+            <span class="expertise-tag reveal" style="--i:0">Marketing Strategy</span>
+            <span class="expertise-tag reveal" style="--i:1">Brand Positioning</span>
+            <span class="expertise-tag reveal" style="--i:2">Brand Identity Design</span>
+            <span class="expertise-tag reveal" style="--i:3">Visual Identity Systems</span>
+            <span class="expertise-tag reveal" style="--i:4">Logo Design</span>
+            <span class="expertise-tag reveal" style="--i:5">Content Strategy</span>
+            <span class="expertise-tag reveal" style="--i:6">Advertising Strategy</span>
+            <span class="expertise-tag reveal" style="--i:7">Performance Marketing</span>
+            <span class="expertise-tag reveal" style="--i:8">Campaign Planning</span>
+            <span class="expertise-tag reveal" style="--i:9">Audience Research</span>
+            <span class="expertise-tag reveal" style="--i:10">Marketing Analytics</span>
+            <span class="expertise-tag reveal" style="--i:11">Brand Guidelines</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EXPERIENCE ==================== -->
+  <section class="insights section" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number reveal">02</span>
+        <h2 class="section-title reveal-text">Experience</h2>
+      </div>
+      <div class="insights-grid">
+        <article class="insight-card reveal" style="--i:0">
+          <div class="insight-card-mark">//</div>
+          <h3 class="insight-card-heading">Digital Marketing Strategy — Stars STEMers Academy</h3>
+          <p class="insight-card-text">Stars STEMers Academy needed a systematic approach to grow enrollment and build brand visibility in a competitive educational market. The challenge was not a lack of potential students — it was a lack of strategic marketing infrastructure. I developed and implemented a cross-platform digital marketing strategy combining paid advertising, audience segmentation, and content-driven growth. By using data analytics to optimize campaign performance and allocate budget toward highest-performing channels, I increased course enrollments, improved brand visibility, and built a marketing system that continues to perform beyond individual campaigns. Every decision was grounded in audience research and performance data — not assumptions about what might work.</p>
+          <footer class="insight-card-author">2022 — Present</footer>
+        </article>
+        <article class="insight-card reveal" style="--i:1">
+          <div class="insight-card-mark">//</div>
+          <h3 class="insight-card-heading">Leadership & Organizational Strategy</h3>
+          <p class="insight-card-text">As Head of Media and Chair of Training & Skills Development for a national scouting organization, I led teams, managed communication strategies, developed training programs, and built international partnerships — including with Indonesian Scout organizations. I organized national and international events, represented the organization globally, and earned more than 12 achievement badges for leadership and performance. This experience taught me that effective marketing and effective leadership share the same foundation: clear communication, structured planning, strategic thinking, and the ability to coordinate diverse teams toward a common objective. These are the same principles I apply to every marketing strategy I develop.</p>
+          <footer class="insight-card-author">2020 — Present</footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BRAND IDENTITY — FIT ==================== -->
+  <section class="fit-case-study section" id="brand-identity">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number reveal">03</span>
+        <h2 class="section-title reveal-text">Brand Identity</h2>
+      </div>
+    </div>
+
+    <!-- FIT Hero -->
+    <div class="fit-hero reveal">
+      <div class="fit-hero-image-wrap">
+        <img src="assets/01. main logo.png" alt="FIT Brand Identity System — Logo variations, color palette, and brand applications" class="fit-hero-image">
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- FIT Header -->
+      <div class="fit-header reveal">
+        <div class="fit-header-top">
+          <span class="fit-label">Featured Case Study</span>
+          <span class="fit-category">Brand Identity Design</span>
+        </div>
+        <h3 class="fit-title">FIT</h3>
+        <p class="fit-subtitle">A modern fitness brand built around strength, discipline, and continuous self-improvement.</p>
+        <div class="fit-meta">
+          <span>Fitness / Gym / Activewear</span>
+          <span>Brand Identity Project</span>
+        </div>
+      </div>
+
+      <!-- FIT Overview -->
+      <div class="fit-section reveal">
+        <h4 class="fit-section-title">Project Overview</h4>
+        <p class="fit-section-text">FIT is a modern fitness brand created for individuals who are committed to strength, discipline, and continuous self-improvement. The goal was to build a visual identity that communicates energy, confidence, movement, and performance while remaining clean, bold, and highly recognizable across both digital and physical touchpoints. The identity is designed to appeal to gym enthusiasts, athletes, and active individuals seeking a brand that reflects motivation and progress.</p>
+      </div>
+
+      <!-- FIT Challenge -->
+      <div class="fit-section reveal">
+        <h4 class="fit-section-title">Brand Challenge</h4>
+        <p class="fit-section-text">Create a visual identity that stands out in the crowded fitness industry while avoiding generic bodybuilding aesthetics. The brand needed to feel bold, energetic, modern, strong, dynamic, minimal, and instantly recognizable — a difficult balance in a market saturated with aggressive visual language.</p>
+      </div>
+
+      <!-- FIT Strategy -->
+      <div class="fit-section reveal">
+        <h4 class="fit-section-title">Brand Strategy</h4>
+        <p class="fit-section-text">The strategy focused on creating a brand that represents movement and consistency. Every visual element was designed to communicate progress over perfection, strength through discipline, high performance, motivation, confidence, energy, and community. The identity had to feel aspirational without being intimidating — welcoming to beginners while respecting the dedication of serious athletes.</p>
+      </div>
+
+      <!-- FIT Design Solution -->
+      <div class="fit-section reveal">
+        <h4 class="fit-section-title">Design Solution</h4>
+        <p class="fit-section-text">The identity combines bold geometric typography with a vibrant accent color to create a memorable visual system. The lime-green symbol represents energy, growth, and continuous movement, acting as the brand's signature element. The logo is designed to remain highly legible across apparel, gym signage, social media, mobile applications, packaging, and promotional materials.</p>
+      </div>
+
+      <!-- FIT Color Palette -->
+      <div class="fit-section reveal">
+        <h4 class="fit-section-title">Color Palette</h4>
+        <div class="fit-colors">
+          <div class="fit-color">
+            <div class="fit-color-swatch" style="background: #0A0A0A;"></div>
+            <span class="fit-color-name">Blackout</span>
+            <span class="fit-color-hex">#0A0A0A</span>
+            <span class="fit-color-desc">Power and determination</span>
+          </div>
+          <div class="fit-color">
+            <div class="fit-color-swatch" style="background: #C8FF00;"></div>
+            <span class="fit-color-name">Electric</span>
+            <span class="fit-color-hex">#C8FF00</span>
+            <span class="fit-color-desc">Energy, motivation, performance</span>
+          </div>
+          <div class="fit-color">
+            <div class="fit-color-swatch" style="background: #F5F4F0;"></div>
+            <span class="fit-color-name">Chalk</span>
+            <span class="fit-color-hex">#F5F4F0</span>
+            <span class="fit-color-desc">Simplicity and clarity</span>
+          </div>
+          <div class="fit-color">
+            <div class="fit-color-swatch" style="background: #1E1E1E;"></div>
+            <span class="fit-color-name">Iron</span>
+            <span class="fit-color-hex">#1E1E1E</span>
+            <span class="fit-color-desc">Stability and balance</span>
+          </div>
+        </div>
+        <p class="fit-section-text">The color system creates a high-contrast identity that feels modern, athletic, and memorable. Black and electric lime form the primary pairing, while chalk and iron provide supporting tones for extended applications.</p>
+      </div>
+
+      <!-- FIT Brand Personality -->
+      <div class="fit-section reveal">
+        <h4 class="fit-section-title">Brand Personality</h4>
+        <div class="fit-personality-tags">
+          <span class="fit-personality-tag">Bold</span>
+          <span class="fit-personality-tag">Energetic</span>
+          <span class="fit-personality-tag">Confident</span>
+          <span class="fit-personality-tag">Motivational</span>
+          <span class="fit-personality-tag">Modern</span>
+          <span class="fit-personality-tag">Powerful</span>
+          <span class="fit-personality-tag">Minimal</span>
+          <span class="fit-personality-tag">Athletic</span>
+        </div>
+      </div>
+
+      <!-- FIT Applications -->
+      <div class="fit-section reveal">
+        <h4 class="fit-section-title">Brand Applications</h4>
+        <p class="fit-section-text">The identity is designed to perform across every customer touchpoint — from gym apparel and sportswear to water bottles, protein packaging, social media, mobile app UI, gym signage, membership cards, marketing campaigns, and merchandise. Each application maintains visual consistency while adapting to the specific context and medium.</p>
+      </div>
+
+      <!-- FIT Final Result -->
+      <div class="fit-section fit-final reveal">
+        <h4 class="fit-section-title">Final Result</h4>
+        <p class="fit-section-text">The final identity delivers a cohesive and scalable visual system that positions FIT as a contemporary fitness brand built around strength, movement, and performance. The project demonstrates the ability to combine strategic thinking with visual identity design, creating brands that are not only visually distinctive but also aligned with their target audience and market positioning.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== AISHA CASE STUDY ==================== -->
+  <section class="aisha-case-study section" id="aisha">
+    <!-- AISHA Hero -->
+    <div class="aisha-hero reveal">
+      <div class="aisha-hero-image-wrap">
+        <img src="assets/02. main logo.png" alt="AISHA Brand Identity System — Logo, packaging, and visual identity" class="aisha-hero-image">
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- AISHA Header -->
+      <div class="aisha-header reveal">
+        <div class="aisha-header-top">
+          <span class="aisha-label">Featured Case Study</span>
+          <span class="aisha-category">Brand Identity / Packaging / Visual Identity System</span>
+        </div>
+        <h3 class="aisha-title">AISHA</h3>
+        <p class="aisha-subtitle">A natural hair care brand built around purity, self-care, and the premium quality of botanical ingredients.</p>
+        <div class="aisha-meta">
+          <span>Natural Hair Care & Organic Beauty</span>
+          <span>Brand Identity Project</span>
+        </div>
+      </div>
+
+      <!-- AISHA Overview -->
+      <div class="aisha-section reveal">
+        <h4 class="aisha-section-title">Project Overview</h4>
+        <p class="aisha-section-text">AISHA is a natural hair care brand specializing in premium botanical oils and hair ritual products designed to nourish, strengthen, and restore healthy hair. The goal of the project was to create a calm, elegant, and trustworthy visual identity that reflects purity, self-care, and the premium quality of natural ingredients. The identity was designed to position AISHA as a modern beauty brand that combines nature, simplicity, and luxury without feeling overly decorative.</p>
+      </div>
+
+      <!-- AISHA Challenge -->
+      <div class="aisha-section reveal">
+        <h4 class="aisha-section-title">Brand Challenge</h4>
+        <p class="aisha-section-text">Develop a visual identity that differentiates the brand from typical natural oil products while building trust and communicating quality. The identity needed to feel natural, elegant, minimal, premium, feminine, warm, authentic, and timeless — a careful balance in a market where natural brands often lean too rustic or too clinical.</p>
+      </div>
+
+      <!-- AISHA Strategy -->
+      <div class="aisha-section reveal">
+        <h4 class="aisha-section-title">Brand Strategy</h4>
+        <p class="aisha-section-text">The strategy centered around the idea that healthy hair begins with consistent care rather than quick fixes. The brand communicates a slow beauty philosophy, encouraging customers to view hair care as a relaxing ritual instead of a routine. Every visual decision was made to reinforce feelings of calm, confidence, wellness, and authenticity.</p>
+      </div>
+
+      <!-- AISHA Design Solution -->
+      <div class="aisha-section reveal">
+        <h4 class="aisha-section-title">Design Solution</h4>
+        <p class="aisha-section-text">The logo combines refined typography with a minimalist monogram, creating an identity that feels elegant, memorable, and highly adaptable across packaging and digital platforms. The visual system uses warm earthy tones inspired by natural oils, botanical ingredients, wood, clay, and organic textures. The result is a sophisticated identity that feels approachable while maintaining a premium market position.</p>
+      </div>
+
+      <!-- AISHA Color Palette -->
+      <div class="aisha-section reveal">
+        <h4 class="aisha-section-title">Color Palette</h4>
+        <div class="aisha-colors">
+          <div class="aisha-color">
+            <div class="aisha-color-swatch" style="background: #3D2B1F;"></div>
+            <span class="aisha-color-name">Dark Brown</span>
+            <span class="aisha-color-desc">Trust, richness, natural ingredients</span>
+          </div>
+          <div class="aisha-color">
+            <div class="aisha-color-swatch" style="background: #8B6F47;"></div>
+            <span class="aisha-color-name">Warm Brown</span>
+            <span class="aisha-color-desc">Comfort and authenticity</span>
+          </div>
+          <div class="aisha-color">
+            <div class="aisha-color-swatch" style="background: #F5F0E8;"></div>
+            <span class="aisha-color-name">Soft Beige</span>
+            <span class="aisha-color-desc">Purity and simplicity</span>
+          </div>
+          <div class="aisha-color">
+            <div class="aisha-color-swatch" style="background: #D4C5A9;"></div>
+            <span class="aisha-color-name">Sand</span>
+            <span class="aisha-color-desc">Calmness and warmth</span>
+          </div>
+        </div>
+        <p class="aisha-section-text">The palette creates a warm, premium, and timeless aesthetic that aligns with the brand's natural positioning. Earth tones form the foundation, while soft beige and sand provide breathing room across applications.</p>
+      </div>
+
+      <!-- AISHA Brand Personality -->
+      <div class="aisha-section reveal">
+        <h4 class="aisha-section-title">Brand Personality</h4>
+        <div class="aisha-personality-tags">
+          <span class="aisha-personality-tag">Elegant</span>
+          <span class="aisha-personality-tag">Natural</span>
+          <span class="aisha-personality-tag">Warm</span>
+          <span class="aisha-personality-tag">Minimal</span>
+          <span class="aisha-personality-tag">Premium</span>
+          <span class="aisha-personality-tag">Authentic</span>
+          <span class="aisha-personality-tag">Feminine</span>
+          <span class="aisha-personality-tag">Calm</span>
+          <span class="aisha-personality-tag">Trustworthy</span>
+        </div>
+      </div>
+
+      <!-- AISHA Applications -->
+      <div class="aisha-section reveal">
+        <h4 class="aisha-section-title">Brand Applications</h4>
+        <p class="aisha-section-text">The identity extends across product packaging, hair oil bottles, luxury gift boxes, printed inserts, loyalty cards, social media, website, marketing materials, beauty campaigns, and retail display. Each application maintains visual consistency while adapting to the specific context — from the tactile experience of unboxing a product to the digital presence on social platforms.</p>
+      </div>
+
+      <!-- AISHA Final Result -->
+      <div class="aisha-section aisha-final reveal">
+        <h4 class="aisha-section-title">Final Result</h4>
+        <p class="aisha-section-text">AISHA was developed as a complete visual identity system that communicates quality, wellness, and premium natural beauty. The project demonstrates the ability to transform a brand strategy into a cohesive identity system that strengthens brand recognition, builds customer trust, and creates a consistent experience across every customer touchpoint.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECTS ==================== -->
+  <section class="services section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number reveal">04</span>
+        <h2 class="section-title reveal-text">Projects</h2>
+      </div>
+      <div class="services-grid">
+        <article class="service-card reveal" style="--i:0">
+          <div class="service-card-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <rect x="4" y="8" width="24" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M16 4L20 8H12L16 4Z" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="16" cy="16" r="3" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3 class="service-card-title">Hackathon WLP Playground</h3>
+          <p class="service-card-desc">Participated in this Cairo-based hackathon focused on solving real-world problems through technology and collaboration. The experience sharpened my ability to think under pressure, work within teams, and develop solutions with limited resources — skills that directly translate to fast-paced marketing environments.</p>
+        </article>
+        <article class="service-card reveal" style="--i:1">
+          <div class="service-card-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M16 2L30 16L16 30L2 16L16 2Z" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="16" cy="16" r="4" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3 class="service-card-title">Sustainable Cities Workshop — WUF</h3>
+          <p class="service-card-desc">Presented at the World Urban Forum in a workshop on sustainable urban development. Contributed to discussions on how cities can integrate sustainability into planning and infrastructure — an experience that deepened my analytical approach to complex, multi-stakeholder challenges.</p>
+        </article>
+        <article class="service-card reveal" style="--i:2">
+          <div class="service-card-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M6 26L16 6L26 26H6Z" stroke="currentColor" stroke-width="1.5"/>
+              <line x1="16" y1="14" x2="16" y2="20" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="16" cy="10" r="1.5" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3 class="service-card-title">Robotics Competitions</h3>
+          <p class="service-card-desc">Competed in Robocup, Codeavour, Innovators, and Egypt Robotics. Each competition required technical skill, strategic thinking, and iterative problem-solving under competitive conditions — building, programming, and refining systems that perform under pressure.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+  <!-- ==================== SKILLS ==================== -->
+  <section class="process section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number reveal">04</span>
+        <h2 class="section-title reveal-text">Skills</h2>
+      </div>
+      <div class="process-timeline">
+        <div class="process-line"></div>
+        <div class="process-steps">
+          <div class="process-step reveal" style="--i:0">
+            <div class="process-step-number">01</div>
+            <div class="process-step-content">
+              <h3 class="process-step-title">Marketing Strategy</h3>
+              <p class="process-step-desc">Marketing Strategy · Advertising Strategy · Brand Positioning · Campaign Strategy · Audience Segmentation · Consumer Research · Customer Journey Mapping · Content Strategy</p>
+            </div>
+          </div>
+          <div class="process-step reveal" style="--i:1">
+            <div class="process-step-number">02</div>
+            <div class="process-step-content">
+              <h3 class="process-step-title">Brand Identity Design</h3>
+              <p class="process-step-desc">Visual Identity Systems · Logo Design · Color Palette Development · Typography Systems · Brand Guidelines · Social Media Identity · Marketing Collateral</p>
+            </div>
+          </div>
+          <div class="process-step reveal" style="--i:2">
+            <div class="process-step-number">03</div>
+            <div class="process-step-content">
+              <h3 class="process-step-title">Performance & Analytics</h3>
+              <p class="process-step-desc">Performance Marketing · Marketing Analytics · Conversion Optimization · Creative Problem Solving</p>
+            </div>
+          </div>
+          <div class="process-step reveal" style="--i:3">
+            <div class="process-step-number">04</div>
+            <div class="process-step-content">
+              <h3 class="process-step-title">Platforms & Tools</h3>
+              <p class="process-step-desc">Google Analytics · Google Tag Manager · Looker Studio · Microsoft Clarity</p>
+            </div>
+          </div>
+          <div class="process-step reveal" style="--i:4">
+            <div class="process-step-number">05</div>
+            <div class="process-step-content">
+              <h3 class="process-step-title">Technical</h3>
+              <p class="process-step-desc">HTML · CSS · JavaScript · Python · AI-Assisted Marketing Workflows</p>
+            </div>
+          </div>
+          <div class="process-step reveal" style="--i:5">
+            <div class="process-step-number">06</div>
+            <div class="process-step-content">
+              <h3 class="process-step-title">Languages</h3>
+              <p class="process-step-desc">Arabic — Native · English — Conversational</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <a href="#hero" class="footer-logo">MI</a>
+          <p class="footer-tagline">Marketing Strategy. Digital Performance. Measurable Growth.</p>
+        </div>
+        <div class="footer-right">
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="#about" class="footer-link">About</a>
+            <a href="#experience" class="footer-link">Experience</a>
+            <a href="#brand-identity" class="footer-link">Brand Identity</a>
+            <a href="#skills" class="footer-link">Skills</a>
+          </nav>
+          <div class="footer-social">
+            <a href="#" class="footer-social-link" aria-label="LinkedIn">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 Mohamed Ismail. All rights reserved.</span>
+        <span>Marketing Strategy. Digital Performance. Measurable Growth.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <!-- Libraries -->
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Main script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
